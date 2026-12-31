@@ -45,11 +45,14 @@ n8n & AI Automation Builder with a background in Risk Advisory and Internal Audi
 
 ---
 
-### GitHub Stats
+### GitHub Activity & Streak
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=digital-wish-with-tush&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=digital-wish-with-tush&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=digital-wish-with-tush&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=digital-wish-with-tush&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
