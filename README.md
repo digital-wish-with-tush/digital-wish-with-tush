@@ -1,6 +1,6 @@
 ### Hi, I'm Tushar Chhabra
 
-n8n & AI Automation Builder with a background in Risk Advisory and Internal Audit (~2 years at Deloitte India).
+n8n & AI Automation Builder with a background in Risk Advisory and Internal Audit (~2 years as an Apprentice at Deloitte India).
 
 > "I understand the process first and automate what matters, not everything."
 
@@ -9,7 +9,7 @@ n8n & AI Automation Builder with a background in Risk Advisory and Internal Audi
 ### What I Build
 
 - Business and finance automations in **n8n** (sales, marketing, and back-office workflows)
-- Website chatbots and AI voice agents
+- Website chatbots
 - Web apps and client websites (**Lovable** + custom automations)
 
 ---
@@ -18,7 +18,7 @@ n8n & AI Automation Builder with a background in Risk Advisory and Internal Audi
 
 - **[GitHub Trends](https://digital-wish-with-tush.github.io/trends/):** Daily top trending GitHub projects explained in simple English and Hinglish for non-tech readers
 - **[Portfolio](https://digital-wish-with-tush.github.io/portfolio/):** Automation projects, chatbots, and client websites
-- **[Builds](https://digital-wish-with-tush.github.io/builds/):** Public web tools and experiments
+- **[Builds](https://digital-wish-with-tush.github.io/builds/):** n8n and AI notes, from zero to your first AI agent
 
 ---
 
