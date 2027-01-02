@@ -61,8 +61,6 @@ n8n & AI Automation Builder with a background in Risk Advisory and Internal Audi
 
 - [Portfolio](https://digital-wish-with-tush.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/tusharchhabraofficial/)
-- [Upwork](https://www.upwork.com/freelancers/~019d535e8d8a24f4b7)
-- [Fiverr](https://www.fiverr.com/tusharbuilds)
 - [Telegram](https://t.me/automation_with_tush)
 
 <p align="left">
